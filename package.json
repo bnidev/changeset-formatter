@@ -68,7 +68,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
     "@changesets/types": "^7.1.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.0.3",
     "esbuild": "^0.28.2",
     "tsdown": "^0.23.8",
